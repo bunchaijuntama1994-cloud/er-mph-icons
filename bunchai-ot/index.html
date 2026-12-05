@@ -15,32 +15,97 @@
 
   <link rel="apple-touch-icon"
         href="./Bunchai_OT_Icon.png">
-
   <link rel="icon" type="image/png"
         href="./Bunchai_OT_Icon.png">
 
   <style>
+    * { box-sizing: border-box; }
+
     body {
       margin: 0;
       min-height: 100vh;
+      min-height: 100dvh;
       display: flex;
       align-items: center;
       justify-content: center;
-      background: #075879;
-      color: white;
+      background: linear-gradient(
+        135deg,
+        #c9fff0 0%,
+        #e8f4ff 55%,
+        #fff0dc 100%
+      );
       font-family: Arial, sans-serif;
+      color: #123c50;
       text-align: center;
+    }
+
+    .container {
+      width: 100%;
+      padding: 30px 20px;
+    }
+
+    .icon {
+      width: 190px;
+      height: 190px;
+      object-fit: contain;
+      border-radius: 38px;
+      filter: drop-shadow(
+        0 12px 20px rgba(0,90,90,.16)
+      );
+    }
+
+    h1 {
+      font-size: 38px;
+      margin: 22px 0 12px;
+      color: #123c50;
+    }
+
+    p {
+      font-size: 17px;
+      line-height: 1.8;
+      color: #315e68;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 25px;
+      padding: 18px 34px;
+      border-radius: 16px;
+      background: #087767;
+      color: white;
+      font-size: 19px;
+      font-weight: bold;
+      text-decoration: none;
+      box-shadow: 0 8px 22px
+        rgba(0,110,90,.20);
+    }
+
+    .btn:active {
+      transform: scale(.98);
     }
   </style>
 </head>
 
 <body>
-  <p>กำลังเปิดระบบ Bunchai OT...</p>
+  <main class="container">
 
-  <script>
-    window.location.replace(
-      "https://script.google.com/macros/s/AKfycbygYhvgQJChw3y7rNIDKWncyS33oXlHF29x8v2Z3ksmmXzb7V_c_N3I1eOHfjcbw_wK/exec"
-    );
-  </script>
+    <img
+      class="icon"
+      src="./Bunchai_OT_Icon.png"
+      alt="Bunchai OT">
+
+    <h1>Bunchai OT</h1>
+
+    <p>
+      ระบบบันทึกและคำนวณค่าตอบแทน<br>
+      OT • EMS • Refer • Standby
+    </p>
+
+    <a class="btn"
+       href="https://script.google.com/macros/s/AKfycbygYhvgQJChw3y7rNIDKWncyS33oXlHF29x8v2Z3ksmmXzb7V_c_N3I1eOHfjcbw_wK/exec">
+      เปิดระบบ Bunchai OT
+    </a>
+
+  </main>
 </body>
 </html>

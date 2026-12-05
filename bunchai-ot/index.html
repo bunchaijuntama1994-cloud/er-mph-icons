@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bunchai OT</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(145deg, #10294f, #086d9d);
+      color: white;
+      font-family: Arial, sans-serif;
+      text-align: center;
+    }
+    .container { padding: 28px; width: 100%; }
+    .logo { font-size: 72px; margin-bottom: 16px; }
+    h1 { font-size: 36px; margin: 12px 0; }
+    p { font-size: 17px; line-height: 1.7; }
+    .btn {
+      display: inline-block;
+      margin-top: 22px;
+      padding: 17px 36px;
+      border-radius: 16px;
+      background: white;
+      color: #10294f;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 19px;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <div class="logo">💰</div>
+    <h1>Bunchai OT</h1>
+    <p>ระบบบันทึกและคำนวณค่าตอบแทน<br>
+       OT • EMS • Refer • Standby</p>
+    <a class="btn" href="#" id="openApp">
+      เปิดระบบ Bunchai OT
+    </a>
+  </main>
+  <script>
+    document.getElementById('openApp')
+      .addEventListener('click', function(e) {
+        e.preventDefault();
+        alert('รอเชื่อมต่อ URL ของ Bunchai OT');
+      });
+  </script>
+</body>
+</html>

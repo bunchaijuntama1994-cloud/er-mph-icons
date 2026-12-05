@@ -80,12 +80,16 @@
     </a>
   </main>
 
-  <script>
-    document.getElementById('openApp')
-      .addEventListener('click', function(e) {
-        e.preventDefault();
-        alert('รอเชื่อมต่อ URL ของระบบจัดเวร');
-      });
-  </script>
+
+<script>
+  document.getElementById('openApp')
+    .addEventListener('click', function(e) {
+      e.preventDefault();
+
+      window.location.href =
+        'https://script.google.com/macros/s/AKfycby4Xd7nrNHh8tFkJKeP_Ba8c1KMOUrzfRZ6EjNdv5SqbJFNeQikA562BDSbXgX5n00FTw/exec';
+    });
+</script>
+
 </body>
 </html>

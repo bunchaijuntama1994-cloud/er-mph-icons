@@ -57,12 +57,15 @@
       เปิดระบบ Bunchai OT
     </a>
   </main>
-  <script>
-    document.getElementById('openApp')
-      .addEventListener('click', function(e) {
-        e.preventDefault();
-        alert('รอเชื่อมต่อ URL ของ Bunchai OT');
-      });
-  </script>
+
+<script>
+  document.getElementById('openApp').addEventListener('click', function(e) {
+    e.preventDefault();
+
+    window.location.href =
+      'https://script.google.com/macros/s/AKfycbygYhvgQJChw3y7rNIDKWncyS33oXlHF29x8v2Z3ksmmXzb7V_c_N3I1eOHfjcbw_wK/exec';
+  });
+</script>
+
 </body>
 </html>

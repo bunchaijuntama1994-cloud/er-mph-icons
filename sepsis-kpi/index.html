@@ -1,1 +1,160 @@
-Sepsis KPI
+
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#d9f7ec">
+  <meta name="apple-mobile-web-app-capable"
+        content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style"
+        content="default">
+  <meta name="apple-mobile-web-app-title"
+        content="Sepsis KPI">
+
+  <title>Sepsis KPI | ER MPH</title>
+
+  <link rel="apple-touch-icon"
+        sizes="180x180"
+        href="./Sepsis_KPI_Icon.png">
+  <link rel="icon" type="image/png"
+        href="./Sepsis_KPI_Icon.png">
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      min-height: 100dvh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      color: #123e49;
+      background: linear-gradient(
+        135deg,
+        #cef8e9 0%,
+        #e5f3ff 55%,
+        #fff0e9 100%
+      );
+    }
+
+    .container {
+      width: 100%;
+      max-width: 520px;
+      padding: 32px 24px;
+    }
+
+    .app-icon {
+      display: block;
+      width: 210px;
+      height: 210px;
+      object-fit: contain;
+      margin: 0 auto 28px;
+      border-radius: 42px;
+      filter: drop-shadow(
+        0 12px 20px rgba(0,70,90,.18)
+      );
+    }
+
+    h1 {
+      font-size: clamp(30px, 6vw, 42px);
+      font-weight: 800;
+      margin: 12px 0 18px;
+    }
+
+    .subtitle {
+      font-size: 19px;
+      font-weight: 600;
+      line-height: 1.7;
+      margin: 0;
+    }
+
+    .description {
+      font-size: 16px;
+      line-height: 1.8;
+      margin-top: 15px;
+      color: #416b74;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 30px;
+      padding: 19px 38px;
+      border-radius: 17px;
+      background: linear-gradient(
+        135deg, #087f6c, #176f78
+      );
+      color: white;
+      font-size: 19px;
+      font-weight: bold;
+      text-decoration: none;
+      box-shadow: 0 10px 24px
+        rgba(0,100,90,.20);
+      transition: .2s;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+      filter: brightness(1.08);
+    }
+
+    .footer {
+      margin-top: 38px;
+      font-size: 12px;
+      line-height: 1.7;
+      color: #587a80;
+    }
+
+    @media (max-width: 480px) {
+      .app-icon {
+        width: 185px;
+        height: 185px;
+      }
+
+      .btn {
+        width: 100%;
+        max-width: 320px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <main class="container">
+
+    <img
+      class="app-icon"
+      src="./Sepsis_KPI_Icon.png"
+      alt="Sepsis KPI ER">
+
+    <h1>Sepsis KPI System</h1>
+
+    <p class="subtitle">
+      ระบบบันทึกข้อมูลผู้ป่วย<br>
+      Sepsis / Septic Shock
+    </p>
+
+    <p class="description">
+      ห้องอุบัติเหตุฉุกเฉินและนิติเวช<br>
+      โรงพยาบาลเมืองปาน จังหวัดลำปาง
+    </p>
+
+    <a class="btn"
+       href="https://script.google.com/macros/s/AKfycbwhi8YigQXmKv_lCo3YZ1R5Kc-MOQzHSSvEADO3eg1cdKKTRlEsHqewAZ2L3Wx_A0zR9w/exec">
+      เปิดระบบ Sepsis KPI
+    </a>
+
+    <div class="footer">
+      ER Muangpan Hospital · Lampang<br>
+      Developer: BUNCHAI JUNTAMA ENP
+    </div>
+
+  </main>
+</body>
+</html>

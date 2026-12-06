@@ -3,12 +3,22 @@
 <html lang="th">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#d6f7ed">
-  <title>Nurse MPH | บันทึกปฏิบัติหน้าที่พยาบาล</title>
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#d5f8ed">
+  <meta name="apple-mobile-web-app-capable"
+        content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style"
+        content="default">
+  <meta name="apple-mobile-web-app-title"
+        content="Nurse MPH">
 
-  <link rel="apple-touch-icon" href="Nurse_MPH_Icon.png">
-  <link rel="icon" type="image/png" href="Nurse_MPH_Icon.png">
+  <title>Nurse MPH</title>
+
+  <link rel="apple-touch-icon"
+        href="./Nurse_MPH_Icon.png">
+  <link rel="icon" type="image/png"
+        href="./Nurse_MPH_Icon.png">
 
   <style>
     * { box-sizing: border-box; }
@@ -22,74 +32,81 @@
       justify-content: center;
       font-family: Arial, sans-serif;
       text-align: center;
-      color: #153d4b;
+      color: #123c4a;
       background: linear-gradient(
         135deg,
-        #ccf7e9 0%,
-        #e6f7ff 48%,
-        #f2edff 78%,
-        #fff4e8 100%
+        #c8fae9 0%,
+        #e5f4ff 55%,
+        #fff1e4 100%
       );
     }
 
     .container {
       width: 100%;
-      max-width: 480px;
-      padding: 35px 22px;
+      max-width: 520px;
+      padding: 35px 24px;
     }
 
     .app-icon {
-      width: 190px;
-      height: 190px;
-      max-width: 60vw;
-      max-height: 60vw;
+      display: block;
+      width: 210px;
+      height: 210px;
       object-fit: contain;
-      border-radius: 38px;
-      filter: drop-shadow(0 10px 18px #a6c7c8);
+      margin: 0 auto 26px;
+      border-radius: 42px;
+      filter: drop-shadow(
+        0 12px 18px rgba(0,80,90,.15)
+      );
     }
 
     h1 {
-      font-size: 36px;
-      margin: 25px 0 12px;
+      font-size: clamp(30px, 6vw, 42px);
+      margin: 12px 0 20px;
       font-weight: 800;
-      color: #103e50;
     }
 
-    .subtitle {
-      font-size: 20px;
-      font-weight: bold;
-      line-height: 1.7;
+    .description {
+      font-size: 18px;
+      line-height: 1.8;
       margin: 0;
-    }
-
-    .hospital {
-      font-size: 15px;
-      color: #49747c;
-      margin-top: 12px;
     }
 
     .btn {
       display: inline-block;
-      margin-top: 32px;
-      padding: 18px 30px;
+      margin-top: 40px;
+      padding: 19px 36px;
       border-radius: 17px;
-      background: #087e70;
+      background: #087e6b;
       color: white;
-      text-decoration: none;
       font-size: 19px;
       font-weight: bold;
-      box-shadow: 0 8px 20px #a2d6c8;
-      transition: transform .2s;
+      text-decoration: none;
+      box-shadow: 0 10px 22px
+        rgba(0,110,90,.18);
+      transition: .2s;
     }
 
-    .btn:active {
-      transform: scale(.97);
+    .btn:hover {
+      background: #066657;
+      transform: translateY(-2px);
     }
 
     .footer {
       margin-top: 35px;
       font-size: 12px;
-      color: #63868a;
+      color: #52787d;
+    }
+
+    @media(max-width:480px) {
+      .app-icon {
+        width: 185px;
+        height: 185px;
+      }
+
+      .btn {
+        width: 100%;
+        max-width: 310px;
+      }
     }
   </style>
 </head>
@@ -99,35 +116,26 @@
 
     <img
       class="app-icon"
-      src="Nurse_MPH_Icon.png"
+      src="./Nurse_MPH_Icon.png"
       alt="Nurse MPH">
 
     <h1>Nurse MPH</h1>
 
-    <p class="subtitle">
-      บันทึกปฏิบัติหน้าที่พยาบาล
+    <p class="description">
+      ระบบบันทึกปฏิบัติหน้าที่พยาบาล<br>
+      โรงพยาบาลเมืองปาน จังหวัดลำปาง
     </p>
 
-    <p class="hospital">
-      ER MPH • โรงพยาบาลเมืองปาน
-    </p>
-
-    <a class="btn" href="#" id="openApp">
+    <a class="btn"
+       href="https://script.google.com/macros/s/AKfycbyP1knutDy4SEx4KOOyog8hOovse0nH6vsNImvafeapbvEwJzBUfAldzcu66Kcqm_DF-A/exec">
       เปิดระบบ Nurse MPH
     </a>
 
     <div class="footer">
-      Developed by BUNCHAI JUNTAMA ENP
+      ER MPH · Nursing Duty Management<br>
+      Developer: BUNCHAI JUNTAMA ENP
     </div>
 
   </main>
-
-  <script>
-    document.getElementById('openApp')
-      .addEventListener('click', function(e) {
-        e.preventDefault();
-        alert('รอเชื่อมต่อ URL ระบบ Nurse MPH');
-      });
-  </script>
 </body>
 </html>

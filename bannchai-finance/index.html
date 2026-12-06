@@ -1,1 +1,153 @@
-Bannchai Finance
+
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102448">
+  <title>Bannchai Finance 2027</title>
+
+  <link rel="icon" type="image/png"
+        href="./Bannchai_Finance_Icon.png">
+  <link rel="apple-touch-icon"
+        href="./Bannchai_Finance_Icon.png">
+
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      min-height: 100dvh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      color: #102448;
+      background: linear-gradient(
+        135deg,
+        #dceaff 0%,
+        #f6f8ff 52%,
+        #ffe6e9 100%
+      );
+    }
+
+    .container {
+      width: 100%;
+      max-width: 520px;
+      padding: 35px 20px;
+    }
+
+    .logo {
+      display: block;
+      width: 210px;
+      height: 210px;
+      object-fit: contain;
+      border-radius: 42px;
+      margin: 0 auto 25px;
+      filter: drop-shadow(
+        0 14px 20px rgba(16,36,72,.20)
+      );
+    }
+
+    h1 {
+      font-size: clamp(30px, 7vw, 40px);
+      line-height: 1.2;
+      font-weight: 800;
+      margin: 0 0 15px;
+    }
+
+    .subtitle {
+      font-size: 18px;
+      line-height: 1.8;
+      color: #344c70;
+      margin-bottom: 14px;
+    }
+
+    .description {
+      font-size: 14px;
+      line-height: 1.8;
+      color: #60718a;
+      margin-bottom: 35px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 18px 32px;
+      border-radius: 16px;
+      background: linear-gradient(
+        135deg, #174b9c, #d52e4d
+      );
+      color: white;
+      font-size: 18px;
+      font-weight: bold;
+      text-decoration: none;
+      box-shadow:
+        0 10px 25px rgba(20,60,120,.22);
+      transition: transform .2s;
+    }
+
+    .btn:hover {
+      transform: translateY(-3px);
+    }
+
+    .footer {
+      margin-top: 38px;
+      font-size: 11px;
+      line-height: 1.8;
+      color: #64748b;
+    }
+  </style>
+</head>
+
+<body>
+  <main class="container">
+
+    <img
+      class="logo"
+      src="./Bannchai_Finance_Icon.png"
+      alt="Bannchai Finance Icon"
+    >
+
+    <h1>Bannchai Finance<br>2027</h1>
+
+    <div class="subtitle">
+      ระบบบริหารการเงินส่วนบุคคล<br>
+      Personal Finance Management
+    </div>
+
+    <div class="description">
+      รายรับ · รายจ่าย · ภาระหนี้ · เงินออม<br>
+      วางแผนวันนี้ เพื่ออิสรภาพทางการเงินในอนาคต
+    </div>
+
+    <a class="btn" id="openApp" href="#">
+      เปิดระบบ Bannchai Finance
+    </a>
+
+    <div class="footer">
+      Bannchai Finance · 2027<br>
+      Developer: BUNCHAI JUNTAMA ENP
+    </div>
+
+  </main>
+
+  <script>
+    const APP_URL = "";
+
+    document.getElementById("openApp")
+      .addEventListener("click", function(e) {
+        e.preventDefault();
+
+        if (!APP_URL) {
+          alert("กรุณาเชื่อมต่อ URL ของ Bannchai Finance");
+          return;
+        }
+
+        window.location.href = APP_URL;
+      });
+  </script>
+</body>
+</html>

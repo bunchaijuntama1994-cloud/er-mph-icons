@@ -1,0 +1,133 @@
+
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#d6f7ed">
+  <title>Nurse MPH | บันทึกปฏิบัติหน้าที่พยาบาล</title>
+
+  <link rel="apple-touch-icon" href="Nurse_MPH_Icon.png">
+  <link rel="icon" type="image/png" href="Nurse_MPH_Icon.png">
+
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      min-height: 100dvh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      color: #153d4b;
+      background: linear-gradient(
+        135deg,
+        #ccf7e9 0%,
+        #e6f7ff 48%,
+        #f2edff 78%,
+        #fff4e8 100%
+      );
+    }
+
+    .container {
+      width: 100%;
+      max-width: 480px;
+      padding: 35px 22px;
+    }
+
+    .app-icon {
+      width: 190px;
+      height: 190px;
+      max-width: 60vw;
+      max-height: 60vw;
+      object-fit: contain;
+      border-radius: 38px;
+      filter: drop-shadow(0 10px 18px #a6c7c8);
+    }
+
+    h1 {
+      font-size: 36px;
+      margin: 25px 0 12px;
+      font-weight: 800;
+      color: #103e50;
+    }
+
+    .subtitle {
+      font-size: 20px;
+      font-weight: bold;
+      line-height: 1.7;
+      margin: 0;
+    }
+
+    .hospital {
+      font-size: 15px;
+      color: #49747c;
+      margin-top: 12px;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 32px;
+      padding: 18px 30px;
+      border-radius: 17px;
+      background: #087e70;
+      color: white;
+      text-decoration: none;
+      font-size: 19px;
+      font-weight: bold;
+      box-shadow: 0 8px 20px #a2d6c8;
+      transition: transform .2s;
+    }
+
+    .btn:active {
+      transform: scale(.97);
+    }
+
+    .footer {
+      margin-top: 35px;
+      font-size: 12px;
+      color: #63868a;
+    }
+  </style>
+</head>
+
+<body>
+  <main class="container">
+
+    <img
+      class="app-icon"
+      src="Nurse_MPH_Icon.png"
+      alt="Nurse MPH">
+
+    <h1>Nurse MPH</h1>
+
+    <p class="subtitle">
+      บันทึกปฏิบัติหน้าที่พยาบาล
+    </p>
+
+    <p class="hospital">
+      ER MPH • โรงพยาบาลเมืองปาน
+    </p>
+
+    <a class="btn" href="#" id="openApp">
+      เปิดระบบ Nurse MPH
+    </a>
+
+    <div class="footer">
+      Developed by BUNCHAI JUNTAMA ENP
+    </div>
+
+  </main>
+
+  <script>
+    document.getElementById('openApp')
+      .addEventListener('click', function(e) {
+        e.preventDefault();
+        alert('รอเชื่อมต่อ URL ระบบ Nurse MPH');
+      });
+  </script>
+</body>
+</html>
